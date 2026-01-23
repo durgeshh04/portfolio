@@ -1,33 +1,46 @@
-import { motion } from "framer-motion";
-import { FaGithub } from "react-icons/fa";
-
-export default function ProjectCard({ title, desc, tech, link }) {
+export default function ProjectCard({
+  title,
+  desc,
+  tech,
+  github,
+  demo,
+  image,
+}) {
   return (
-    <motion.div
-      whileHover={{ y: -6, scale: 1.01 }}
-      transition={{ type: "spring", stiffness: 200, damping: 18 }}
-      className="border border-white/10 bg-gradient-to-br from-neutral-900/70 to-neutral-800/40 p-6 rounded-xl shadow-md hover:shadow-xl"
-    >
-      <h3 className="font-semibold text-xl">{title}</h3>
-      <p className="text-neutral-400 mt-2">{desc}</p>
+    <div className="border border-white/10 bg-neutral-900/60 rounded-xl overflow-hidden">
+      <img src={image} alt={title} className="w-full h-48 object-cover" />
 
-      <div className="flex flex-wrap gap-2 mt-3 text-xs text-neutral-300">
-        {tech.split(",").map((t) => (
-          <span key={t} className="px-2 py-1 bg-white/5 rounded-full">
-            {t.trim()}
-          </span>
-        ))}
+      <div className="p-5">
+        <h3 className="font-semibold text-lg">{title}</h3>
+        <p className="text-neutral-400 mt-2">{desc}</p>
+
+        <div className="flex flex-wrap gap-2 mt-3 text-xs text-neutral-300">
+          {tech.map((t) => (
+            <span key={t} className="px-2 py-1 bg-white/5 rounded-full">
+              {t}
+            </span>
+          ))}
+        </div>
+
+        <div className="flex gap-4 mt-4 text-sm">
+          <a
+            href={github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white"
+          >
+            GitHub
+          </a>
+          <a
+            href={demo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-white"
+          >
+            Live Demo
+          </a>
+        </div>
       </div>
-
-      <motion.a
-        whileHover={{ x: 4 }}
-        href={link}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 mt-4 hover:text-neutral-300 transition"
-      >
-        <FaGithub /> View Code
-      </motion.a>
-    </motion.div>
+    </div>
   );
 }

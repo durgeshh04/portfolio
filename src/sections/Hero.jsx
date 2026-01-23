@@ -73,13 +73,13 @@ export default function Hero() {
           </a>
         </div>
 
-        <a
+        {/* <a
           href="/resume.pdf"
           download
           className="inline-block mt-6 border border-white/20 px-6 py-3 rounded hover:bg-white hover:text-black transition w-full sm:w-auto"
         >
           Download Resume
-        </a>
+        </a> */}
       </div>
     </motion.section>
   );

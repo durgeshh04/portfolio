@@ -1,6 +1,7 @@
 import Section from "../components/Section";
 import ProjectCard from "../components/ProjectCard";
 
+// Pending work need to change the project names, images, and links
 export default function Projects() {
   return (
     <Section title="Projects">

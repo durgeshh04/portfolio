@@ -7,9 +7,18 @@ export default function ProjectCard({
   image,
 }) {
   return (
-    <div className="border border-white/10 bg-neutral-900/60 rounded-xl overflow-hidden">
-      <img src={image} alt={title} className="w-full h-48 object-cover" />
+    <div className="border border-white/10 bg-neutral-900/60 rounded-xl overflow-hidden hover:border-white/20 transition">
+      {/* Image Container */}
+      <div className="w-full flex justify-center bg-black/30 p-4">
+        <img
+          src={image}
+          alt={title}
+          className="w-[85%] max-w-md h-auto object-contain rounded-lg shadow-md"
+          loading="lazy"
+        />
+      </div>
 
+      {/* Content */}
       <div className="p-5">
         <h3 className="font-semibold text-lg">{title}</h3>
         <p className="text-neutral-400 mt-2">{desc}</p>
@@ -27,18 +36,17 @@ export default function ProjectCard({
             href={github}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-white"
+            className="hover:text-white transition"
           >
             GitHub
           </a>
-          <a
-            href={demo}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-white"
-          >
+
+          {/* Demo intentionally hidden until live */}
+          {/*
+          <a href={demo} target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
+          */}
         </div>
       </div>
     </div>

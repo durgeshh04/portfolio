@@ -10,36 +10,32 @@ export default function Projects() {
           title="Daily Thoughts"
           desc="Real-time social media platform"
           tech={["Node.js", "MongoDB", "Socket.io"]}
-          github="https://github.com/..."
-          demo="https://your-demo-url"
-          image="/projects/daily-thoughts.png"
+          github="https://github.com/durgeshh04/daily-thoughts-backend"
+          image="/daily-thoughts.png"
         />
 
         <ProjectCard
           title="Cloud Kitchen Platform"
           desc="Home baker marketplace"
           tech={["Node.js", "PostgreSQL"]}
-          github="https://github.com/..."
-          demo="https://your-demo-url"
-          image="/projects/cloud-kitchen.png"
+          github="https://github.com/durgeshh04/cloud-kitchen-home-bakers"
+          image="/cloud-kitchen.png"
         />
 
         <ProjectCard
-          title="API Gateway System"
-          desc="Scalable API gateway with auth & caching"
-          tech={["Node.js", "Redis", "JWT"]}
-          github="https://github.com/..."
-          demo="https://api-docs-url"
-          image="/projects/api-gateway.png"
+          title="Hotel Management System"
+          desc="Hotel booking and management platform"
+          tech={["Node.js", "Redis", "JWT", "Neon DB", "Prisma"]}
+          github="https://github.com/durgeshh04/hotel-booking-system"
+          image="/hotel-management.png"
         />
 
         <ProjectCard
-          title="Task Management Backend"
+          title="User Management Backend"
           desc="REST API with role-based access"
-          tech={["Express", "PostgreSQL"]}
-          github="https://github.com/..."
-          demo="https://swagger-url"
-          image="/projects/task-manager.png"
+          tech={["Express", "MongoDB"]}
+          github="https://github.com/durgeshh04/user-management-system-backend"
+          image="/user-management.png"
         />
       </div>
     </Section>
